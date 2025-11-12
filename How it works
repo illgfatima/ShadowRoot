@@ -1,0 +1,16 @@
+Parses port ranges like 1-1024 or lists like 22,80,443.
+
+Uses worker threads to connect concurrently (faster).
+
+On success it optionally reads a small banner and records elapsed time.
+
+Outputs a sorted list of open ports with extra info.
+
+Run examples
+
+python3 smart_port_scanner.py 127.0.0.1 22,80,443
+
+python3 smart_port_scanner.py 192.168.1.10 1-1024 --threads 50
+
+Why it’s useful
+Quick local/network troubleshooting, service discovery in labs, learning sockets and concurrency.
